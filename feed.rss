@@ -7,8 +7,30 @@
         <description><![CDATA[Announcements of talks and workshops]]></description>
         <atom:link href="https://www.logicverona.it//feed.rss" rel="self"
                    type="application/rss+xml" />
-        <lastBuildDate>Tue, 10 Nov 2026 17:56:42 UT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 12:17:19 UT</lastBuildDate>
         <item>
+    <title>World Logic Day @UniVerona — Save the Date</title>
+    <link>https://www.logicverona.it//WLD2027.html</link>
+    <description><![CDATA[<article>
+    <h1><a href=/WLD2027.html>World Logic Day @UniVerona — Save the Date</a></h1>
+    <section class="header">
+        December 17, 2026
+    </section>
+    <section>
+        <p><strong>SAVE THE DATE</strong></p>
+<p><strong>Giovedì 14 gennaio 2027</strong>, a partire dalle <strong>ore 14:00</strong>.</p>
+<p><strong>Luogo:</strong> <a href="https://www.di.univr.it/?ent=luogo&amp;id=220">Sala Verde</a> — Ca’ Vignal 3 (La Piramide)<br />
+Dipartimento di Informatica, Università degli Studi di Verona<br />
+Strada Le Grazie 15, 37134 Verona.</p>
+<p><strong>L’evento è aperto a tutti.</strong></p>
+    </section>
+</article>
+]]></description>
+    <pubDate>Thu, 17 Dec 2026 12:17:19 UT</pubDate>
+    <guid>https://www.logicverona.it//WLD2027.html</guid>
+    <dc:creator>Dipartimento di Informatica</dc:creator>
+</item>
+<item>
     <title>Department Seminar</title>
     <link>https://www.logicverona.it//2026-12-02.html</link>
     <description><![CDATA[<article>
@@ -271,37 +293,6 @@ Friday 31st: 16:30-19:30 - Aula T.04 (3 hrs supplementary lectures)<br />
 ]]></description>
     <pubDate>Wed, 08 Oct 2025 15:30:00 UT</pubDate>
     <guid>https://www.logicverona.it//2025-10-27.html</guid>
-    <dc:creator>Dipartimento di Informatica</dc:creator>
-</item>
-<item>
-    <title>CIRM Conference "Synthetic mathematics, logic-affine computation and efficient proof systems"</title>
-    <link>https://www.logicverona.it//2025-09-CIRM.html</link>
-    <description><![CDATA[<article>
-    <h1><a href=/2025-09-CIRM.html>CIRM Conference "Synthetic mathematics, logic-affine computation and efficient proof systems"</a></h1>
-    <section class="header">
-        April 18, 2025
-    </section>
-    <section>
-        <p><strong>Synthetic mathematics, logic-affine computation and efficient proof systems</strong></p>
-<p>CIRM - Centre International de Rencontres Mathématiques, Marseille Luminy, France, 8-12 September 2025.</p>
-<p>Synthetic frameworks have proved to be pivotal tools at the interface of mathematics and informatics, especially enabling concise formalizations and custom proof systems. Noteworthy achievements include homotopy type theory, synthetic computability theory, and synthetic algebraic geometry. Very similar paradigms characterize the related areas of logic-driven computational algebra and geometry, sheaf models and modern realizability theory, and strong negation for constructive reasoning with negative information. Contrasting yet complementary approaches are about to converge, emphasizing the imperative of unifying theoretical underpinnings with practical implementation. With the proposed seminar we aim to extend and deepen the convergence across disciplinary boundaries by fostering exchange and collaboration among experts and practitioners.</p>
-<p>Scientific Committee:<br />
-- Andrej Bauer (University of Ljubljana)<br />
-- Olivia Caramello (IHES)<br />
-- Maria Emilia Maietti (Universita degli Studi di Padova)<br />
-- Michael Rathjen (University of Leeds)</p>
-<p>Organising Committee:<br />
-- Ingo Blechschmidt (University of Augsburg)<br />
-- Liron Cohen (Ben-Gurion University of the Negev)<br />
-- Thierry Coquand (University of Gothenburg)<br />
-- Sara Negri (University of Genoa)<br />
-- Peter Schuster (University of Verona)</p>
-<p>More details will be available on the <a href="https://conferences.cirm-math.fr/3377.html">conference website</a>.</p>
-    </section>
-</article>
-]]></description>
-    <pubDate>Fri, 18 Apr 2025 12:58:41 UT</pubDate>
-    <guid>https://www.logicverona.it//2025-09-CIRM.html</guid>
     <dc:creator>Dipartimento di Informatica</dc:creator>
 </item>
 
